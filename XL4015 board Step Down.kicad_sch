@@ -634,6 +634,219 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Device:R_Potentiometer_Trim"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "RV"
+				(at -4.445 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R_Potentiometer_Trim"
+				(at -2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Trim-potentiometer"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Type" "POT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=r0 2=wiper 3=r1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "resistor variable trimpot trimmer"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Potentiometer*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_Potentiometer_Trim_0_1"
+				(rectangle
+					(start 1.016 2.54)
+					(end -1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.524 0.762) (xy 1.524 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 1.524 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_Potentiometer_Trim_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Diode:ZPDxx"
 			(pin_numbers
 				(hide yes)
@@ -1128,6 +1341,18 @@
 		(uuid "2720ea12-9844-44fe-a5e3-9a71c6b7bb34")
 	)
 	(junction
+		(at 201.93 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "54fc77ed-bd03-4455-8d7f-f6f9b8062cc3")
+	)
+	(junction
+		(at 205.74 92.71)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "77cae29d-dcae-4d08-8681-fd1f2fd624d9")
+	)
+	(junction
 		(at 137.16 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1150,12 +1375,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a6eabb48-e30f-425f-a39e-1b3614574ff7")
-	)
-	(junction
-		(at 205.74 92.71)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ad4a8a28-09e7-4b67-81c7-be5c72ad62d0")
 	)
 	(junction
 		(at 152.4 82.55)
@@ -1198,6 +1417,16 @@
 			(type default)
 		)
 		(uuid "17daecfd-593d-4de6-b277-9739f13b0f69")
+	)
+	(wire
+		(pts
+			(xy 205.74 92.71) (xy 205.74 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18a08621-2df2-4ca2-88cc-37002d3f75f8")
 	)
 	(wire
 		(pts
@@ -1251,7 +1480,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 82.55) (xy 205.74 82.55)
+			(xy 190.5 82.55) (xy 201.93 82.55)
 		)
 		(stroke
 			(width 0)
@@ -1271,7 +1500,7 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 92.71) (xy 205.74 93.98)
+			(xy 205.74 91.44) (xy 205.74 92.71)
 		)
 		(stroke
 			(width 0)
@@ -1351,6 +1580,16 @@
 	)
 	(wire
 		(pts
+			(xy 201.93 82.55) (xy 205.74 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "945ed817-0540-4820-8a78-d7da00c1214d")
+	)
+	(wire
+		(pts
 			(xy 147.32 82.55) (xy 152.4 82.55)
 		)
 		(stroke
@@ -1411,6 +1650,26 @@
 	)
 	(wire
 		(pts
+			(xy 201.93 82.55) (xy 201.93 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dccb25fa-ff94-44dc-8647-3cc6716862c4")
+	)
+	(wire
+		(pts
+			(xy 205.74 82.55) (xy 205.74 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e493bb6e-8278-4ed5-860e-f7531fcc92a9")
+	)
+	(wire
+		(pts
 			(xy 119.38 82.55) (xy 127 82.55)
 		)
 		(stroke
@@ -1418,16 +1677,6 @@
 			(type default)
 		)
 		(uuid "f1f5d598-7f3a-4e47-8779-c17010dca147")
-	)
-	(wire
-		(pts
-			(xy 205.74 90.17) (xy 205.74 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f856e8f3-66b1-48fa-8cf0-1424a8065cdd")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -1506,6 +1755,123 @@
 			(project "XL4015 board Step Down"
 				(path "/b59502e1-a1f6-4b5d-bd67-3ace754ad925"
 					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Potentiometer_Trim")
+		(at 205.74 87.63 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0f209da3-d749-4621-b1d1-ec11a8a365d3")
+		(property "Reference" "RV?"
+			(at 208.28 88.9001 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "R_Potentiometer_Trim"
+			(at 208.28 86.3601 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 205.74 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Trim-potentiometer"
+			(at 205.74 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "R"
+			(at 205.74 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" "POT"
+			(at 205.74 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=r0 2=wiper 3=r1"
+			(at 205.74 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "c7d16875-30a4-4807-b5f6-dfe9efc5d914")
+		)
+		(pin "2"
+			(uuid "9ae88e8f-12c0-4ef6-839e-1e0a48a1aebe")
+		)
+		(pin "1"
+			(uuid "9b3a9faf-c0f8-4ed1-a49f-cc022e6dcfa5")
+		)
+		(instances
+			(project "XL4015 board Step Down"
+				(path "/b59502e1-a1f6-4b5d-bd67-3ace754ad925"
+					(reference "RV?")
 					(unit 1)
 				)
 			)
@@ -1621,7 +1987,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Inductor_THT:L_Toroid_Vertical_L21.6mm_W9.5mm_P7.11mm_Pulse_C"
 			(at 165.1 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -1664,88 +2030,6 @@
 			(project "XL4015 board Step Down"
 				(path "/b59502e1-a1f6-4b5d-bd67-3ace754ad925"
 					(reference "L1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 205.74 86.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8b7e57ab-cff7-4b11-9be9-d038b5154e2f")
-		(property "Reference" "R1"
-			(at 208.28 85.0899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "R"
-			(at 208.28 87.6299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 203.962 86.36 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 205.74 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 205.74 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "a61a9cde-627a-41fb-8127-7ca69ed63b0f")
-		)
-		(pin "1"
-			(uuid "9daacb5a-0c52-4692-8571-b2ca8e3f5365")
-		)
-		(instances
-			(project "XL4015 board Step Down"
-				(path "/b59502e1-a1f6-4b5d-bd67-3ace754ad925"
-					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -1867,7 +2151,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_Trimmer_Voltronics_JR"
 			(at 81.28 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -2191,7 +2475,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "C_US"
+		(property "Value" "220"
 			(at 194.31 87.8839 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2202,7 +2486,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_Trimmer_Voltronics_JR"
 			(at 190.5 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -2273,7 +2557,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ZPDxx"
+		(property "Value" "SS54"
 			(at 154.94 87.6299 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2284,7 +2568,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_THT:D_DO-35_SOD27_P10.16mm_Horizontal"
+		(property "Footprint" "Diode_SMD:D_SMC_Handsoldering"
 			(at 147.955 86.36 0)
 			(hide yes)
 			(show_name no)
