@@ -1,3 +1,46 @@
-# KiCad local history exclusions. Edit to add your own rules.
-fp-info-cache
+# ===== KiCad: file backup & autosave =====
 *-backups/
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_sym-bak
+*.kicad_mod-bak
+_autosave-*
+*-save.pro
+*-save.kicad_pcb
+\#auto_saved_files#
+*.lck
+~*
+
+# ===== KiCad: cache =====
+fp-info-cache
+*-cache.lib
+*-rescue.lib
+*-rescue.dcm
+*-cache.dcm
+
+# ===== KiCad: pengaturan lokal (beda tiap user) =====
+*.kicad_prl
+
+# ===== KiCad: file hasil generate =====
+*.net
+*.xml
+*.csv
+*.rpt
+*.drl
+*.drl.log
+*-job.gbrjob
+
+# ===== Output produksi (hapus baris ini jika ingin di-commit) =====
+gerber/
+gerbers/
+fabrication/
+output/
+
+# ===== Lain-lain =====
+.history/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
